@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ghiza-bg text-ghiza-ink font-sans;
+  }
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+.tap-min {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.diet-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 1.5px solid #15803d;
+  background: #fff;
+  flex-shrink: 0;
+}
+.diet-mark::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #15803d;
+}
+.diet-mark.nonveg {
+  border-color: #b91c1c;
+}
+.diet-mark.nonveg::after {
+  background: #b91c1c;
+}
+
+@keyframes pulseGold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(200, 150, 46, 0.55); }
+  50% { box-shadow: 0 0 0 6px rgba(200, 150, 46, 0.15); }
+}
+.flash-new {
+  animation: pulseGold 1.4s infinite;
+}
